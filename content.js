@@ -246,25 +246,35 @@ const CONTENT = {
     title: "Earlier work, <span>up close.</span>",
     groups: [
       {
+        name: "Disney+",
+        tag: "Lifecycle & Retention",
+        blurb: "Lifecycle email modules I worked on that went out to subscribers: an X-Men ’97 watchlist prompt and a Lollapalooza livestream reminder.",
+        imgs: [
+          { src: "disney-email.jpg", alt: "Disney+ subscriber email modules for X-Men 97 and Lollapalooza", cap: "Disney+ subscriber email" }
+        ]
+      },
+      {
         name: "Mowin Digital",
         tag: "B2B MarTech",
         blurb: "LinkedIn and email campaigns for a Workday AI & ML webinar, plus on-the-ground event management for SS&C Blue Prism Live Singapore.",
         imgs: [
-          { src: "mowin-linkedin.jpg", alt: "Sponsored LinkedIn message for a Workday AI and ML webinar", cap: "LinkedIn sponsored message" },
           { src: "mowin-email.jpg", alt: "Email invitation to a Workday AI and ML webinar", cap: "Webinar email" },
-          { src: "mowin-event.jpg", alt: "Attendees at SS&C Blue Prism Live Singapore", cap: "Event floor · 258 executives" },
-          { src: "mowin-event-stage.jpg", alt: "Main stage at SS&C Blue Prism Live Singapore", cap: "Main stage" }
+          { src: "mowin-linkedin.jpg", alt: "LinkedIn post about SS&C Blue Prism Live Singapore", cap: "LinkedIn event post" },
+          { src: "mowin-event.jpg", alt: "Main hall at SS&C Blue Prism Live Singapore", cap: "Event hall" },
+          { src: "mowin-event-stage.jpg", alt: "Attendees at SS&C Blue Prism Live Singapore", cap: "Event floor · 258 executives" }
         ]
       },
       {
         name: "SMU Sports Fiesta ’23",
         tag: "Deputy of Marketing",
-        blurb: "Led a team of marketing executives behind “Kaiho” — identity rollout, an Instagram grid, TikTok highlights, EDMs, merchandise and an on-campus floor installation.",
+        blurb: "Led marketing for “Kaiho” — identity rollout, an Instagram grid, TikTok highlights, EDMs, merchandise and an on-campus floor installation.",
         imgs: [
           { src: "kaiho-instagram.jpg", alt: "Kaiho 2023 Instagram feed designs", cap: "Instagram grid" },
-          { src: "kaiho-merch.jpg", alt: "Kaiho lanyard, towel, bottle and floor installation", cap: "Merch & installation" },
           { src: "kaiho-tiktok.jpg", alt: "Sports Fiesta TikTok highlights", cap: "TikTok highlights" },
-          { src: "kaiho-team.jpg", alt: "The SMU Sports Fiesta marketing team", cap: "The marketing team" }
+          { src: "kaiho-merch.jpg", alt: "Kaiho branded bottle", cap: "Merchandise · bottle" },
+          { src: "kaiho-towel.jpg", alt: "Kaiho embroidered towel", cap: "Merchandise · towel" },
+          { src: "kaiho-team.jpg", alt: "The SMU Sports Fiesta 2023 marketing team", cap: "The Sports Fiesta marketing team" },
+          { src: "kaiho-floor.jpg", alt: "Sports Fiesta floor installation", cap: "On-campus floor installation" }
         ]
       },
       {
