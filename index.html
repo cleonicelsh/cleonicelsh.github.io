@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cleonice Lim — Growth, Lifecycle & AI Marketing</title>
+  <meta name="description" content="Marketing & Psychology undergraduate who builds AI systems for CRM, lifecycle and growth teams.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236D1230'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-style='italic' text-anchor='middle' fill='white'%3EC%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="progress" id="progress"></div>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="Back to top"><span class="mono-dot"></span><span id="navName"></span></a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#ai">AI work</a>
+      <a href="#growth">Growth</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Campaigns</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav__cta magnetic" id="navCta" href="#contact">Let's talk</a>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="blob blob--1" aria-hidden="true"></div>
+      <div class="blob blob--2" aria-hidden="true"></div>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <div class="chip reveal"><i class="dot"></i><span id="heroStatus"></span></div>
+          <p class="eyebrow reveal" id="heroEyebrow"></p>
+          <h1 class="hero__title" id="heroHeadline"></h1>
+          <p class="hero__lead reveal" id="heroLead"></p>
+          <p class="hero__sub reveal" id="heroSub"></p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--wine magnetic" href="#ai">See the AI work <span>↓</span></a>
+            <a class="btn btn--ghost magnetic" id="heroEmail" href="#">Email me</a>
+          </div>
+        </div>
+        <div class="hero__visual" id="heroVisual" aria-hidden="true">
+          <div class="panel"><span class="orb orb--a"></span><span class="orb orb--b"></span><span class="orb orb--c"></span></div>
+          <div id="heroCards"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="marquee-wrap" aria-hidden="true"><div class="marquee"><div class="marquee__track" id="marquee"></div></div></div>
+
+    <!-- STATS -->
+    <section class="stats" id="stats"><div class="wrap" id="statsGrid"></div></section>
+
+    <!-- AI WORK -->
+    <section class="ai" id="ai">
+      <div class="ai__glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="sechead reveal">
+          <span class="label" id="aiLabel"></span>
+          <h2 class="display" id="aiTitle"></h2>
+          <p class="lede" id="aiIntro"></p>
+        </div>
+        <div id="aiProjects"></div>
+        <div class="more reveal" id="aiMore"></div>
+      </div>
+    </section>
+
+    <!-- GROWTH -->
+    <section class="growth" id="growth">
+      <div class="wrap">
+        <div class="sechead reveal">
+          <span class="label" id="growthLabel"></span>
+          <h2 class="display" id="growthTitle"></h2>
+        </div>
+        <div class="cards3" id="growthCards"></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="quote" id="quote">
+      <div class="wrap">
+        <span class="label" id="quoteLabel"></span>
+        <blockquote class="quote__text" id="quoteText" aria-live="polite"></blockquote>
+        <div class="quote__who"><b id="quoteWho"></b><span id="quoteRole"></span></div>
+        <div class="quote__dots" id="quoteDots" role="tablist" aria-label="Choose quote"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="exp" id="experience">
+      <div class="wrap">
+        <div class="sechead reveal">
+          <span class="label" id="expLabel"></span>
+          <h2 class="display" id="expTitle"></h2>
+        </div>
+        <div class="timeline" id="timeline"></div>
+        <div class="edu reveal" id="edu"></div>
+      </div>
+    </section>
+
+    <!-- CAMPAIGN WORK -->
+    <section class="work" id="work">
+      <div class="wrap">
+        <div class="sechead reveal">
+          <span class="label" id="workLabel"></span>
+          <h2 class="display" id="workTitle"></h2>
+        </div>
+        <div id="workGroups"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills">
+      <div class="wrap">
+        <div class="sechead reveal"><span class="label" id="skillsLabel"></span></div>
+        <div class="skills__grid" id="skillsGrid"></div>
+        <div class="skills__foot reveal" id="skillsFoot"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+            <div class="wrap">
+        <span class="label" id="contactLabel"></span>
+        <h2 class="contact__title" id="contactTitle"></h2>
+        <p class="lede" id="contactNote"></p>
+        <div class="contact__actions">
+          <a class="btn btn--white btn--lg magnetic" id="contactEmail" href="#">Email me</a>
+          <a class="btn btn--line btn--lg magnetic" id="contactLinkedin" href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <button class="btn btn--line btn--lg magnetic" id="copyEmail" type="button">Copy email</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__row">
+      <span id="footLeft"></span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" aria-label="Close image">✕</button>
+    <img alt="">
+    <p></p>
+  </div>
+
+  <noscript><p style="padding:24px;font-family:sans-serif">This site needs JavaScript to display its content. Please enable it.</p></noscript>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
