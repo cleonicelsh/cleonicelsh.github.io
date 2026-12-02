@@ -248,9 +248,11 @@ const CONTENT = {
       {
         name: "Disney+",
         tag: "Lifecycle & Retention",
-        blurb: "Lifecycle email modules I worked on that went out to subscribers: an X-Men ’97 watchlist prompt and a Lollapalooza livestream reminder.",
+        blurb: "Lifecycle messages I worked on that went out to subscribers across email, push and in-app.",
         imgs: [
-          { src: "disney-email.jpg", alt: "Disney+ subscriber email modules for X-Men 97 and Lollapalooza", cap: "Disney+ subscriber email" }
+          { src: "disney-email.jpg", alt: "Disney+ subscriber email modules for X-Men 97 and Lollapalooza", cap: "Disney+ subscriber email" },
+          { src: "disney-push.jpg", alt: "Disney+ push notification for Percy Jackson and the Olympians season 3", cap: "Push notification" },
+          { src: "disney-inapp-poster.jpg", video: "disney-inapp.mp4", alt: "Disney+ in-app message carousel", cap: "In-app message" }
         ]
       },
       {
@@ -274,7 +276,7 @@ const CONTENT = {
           { src: "kaiho-merch.jpg", alt: "Kaiho branded bottle", cap: "Merchandise · bottle" },
           { src: "kaiho-towel.jpg", alt: "Kaiho embroidered towel", cap: "Merchandise · towel" },
           { src: "kaiho-team.jpg", alt: "The SMU Sports Fiesta 2023 marketing team", cap: "The Sports Fiesta marketing team" },
-          { src: "kaiho-floor.jpg", alt: "Sports Fiesta floor installation", cap: "On-campus floor installation" }
+          { src: "kaiho-floor.jpg", alt: "Sports Fiesta handmade installation", cap: "On-Campus Handmade Wall Installation" }
         ]
       },
       {

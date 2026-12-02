@@ -147,13 +147,15 @@
   set("workGroups", C.work.groups.map(g => `
     <div class="wgroup reveal">
       <div class="wgroup__head"><div><span class="wgroup__tag">${g.tag}</span><div class="wgroup__name">${g.name}</div></div><p>${g.blurb}</p></div>
-      <div class="strip">${g.imgs.map(im => `<figure class="shot" tabindex="0" role="button" aria-label="Enlarge: ${im.alt}" data-src="${im.src}" data-cap="${im.cap}"><img src="${im.src}" alt="${im.alt}" loading="lazy"><figcaption>${im.cap}</figcaption></figure>`).join("")}</div>
+      <div class="strip">${g.imgs.map(im => im.video
+        ? `<figure class="shot shot--video"><video src="${im.video}" poster="${im.src}" muted loop autoplay playsinline preload="metadata" aria-label="${im.alt}"></video><figcaption>${im.cap}</figcaption></figure>`
+        : `<figure class="shot" tabindex="0" role="button" aria-label="Enlarge: ${im.alt}" data-src="${im.src}" data-cap="${im.cap}"><img src="${im.src}" alt="${im.alt}" loading="lazy"><figcaption>${im.cap}</figcaption></figure>`).join("")}</div>
     </div>`).join(""));
 
   const lb = $("#lightbox"), lbImg = $("img", lb), lbCap = $("p", lb);
   function openLb(src, cap, alt) { lbImg.src = src; lbImg.alt = alt || cap; lbCap.textContent = cap; lb.hidden = false; $(".lightbox__close", lb).focus(); }
   function closeLb() { lb.hidden = true; lbImg.src = ""; }
-  $$(".shot").forEach(s => {
+  $$(".shot:not(.shot--video)").forEach(s => {
     const go = () => openLb(s.dataset.src, s.dataset.cap, $("img", s).alt);
     s.addEventListener("click", go);
     s.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
