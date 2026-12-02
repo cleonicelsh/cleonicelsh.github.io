@@ -101,8 +101,7 @@
     </article>`).join(""));
 
   set("aiMore", `
-    <div class="more__box"><h3>${C.ai.more.title}</h3><div class="more__items">${C.ai.more.items.map(i => `<div class="more__item"><b>${i.t}</b><p>${i.d}</p></div>`).join("")}</div></div>
-    <div class="more__box"><h3>${C.ai.next.title}</h3><ul>${C.ai.next.items.map(i => `<li>${i}</li>`).join("")}</ul></div>`);
+    <div class="more__box"><h3>${C.ai.more.title}</h3><div class="more__items">${C.ai.more.items.map(i => `<div class="more__item"><b>${i.t}</b><p>${i.d}</p></div>`).join("")}</div></div>`);
 
   /* ---------------- growth ---------------- */
   set("growthLabel", C.growth.label); set("growthTitle", C.growth.title);
