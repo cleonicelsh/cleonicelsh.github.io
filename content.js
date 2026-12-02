@@ -135,14 +135,6 @@ const CONTENT = {
         { t: "Automated title selection", d: "Tested automated title selection as a replacement for manual execution." },
         { t: "Shared AI workspaces", d: "Claude Projects set up with the right context so a new teammate gets full context from their first chat." }
       ]
-    },
-
-    next: {
-      title: "What I'd build next",
-      items: [
-        "SEA localisation — transcreation, not translation (Thai and Bahasa copy runs 20–30% longer; politeness rules differ by market)",
-        "Time-sensitive sports copy with source-verified facts, never reused stats"
-      ]
     }
   },
 
@@ -258,10 +250,10 @@ const CONTENT = {
         tag: "B2B MarTech",
         blurb: "LinkedIn and email campaigns for a Workday AI & ML webinar, plus on-the-ground event management for SS&C Blue Prism Live Singapore.",
         imgs: [
-          { src: "assets/mowin-linkedin.jpg", alt: "Sponsored LinkedIn message for a Workday AI and ML webinar", cap: "LinkedIn sponsored message" },
-          { src: "assets/mowin-email.jpg", alt: "Email invitation to a Workday AI and ML webinar", cap: "Webinar email" },
-          { src: "assets/mowin-event.jpg", alt: "Attendees at SS&C Blue Prism Live Singapore", cap: "Event floor · 258 executives" },
-          { src: "assets/mowin-event-stage.jpg", alt: "Main stage at SS&C Blue Prism Live Singapore", cap: "Main stage" }
+          { src: "mowin-linkedin.jpg", alt: "Sponsored LinkedIn message for a Workday AI and ML webinar", cap: "LinkedIn sponsored message" },
+          { src: "mowin-email.jpg", alt: "Email invitation to a Workday AI and ML webinar", cap: "Webinar email" },
+          { src: "mowin-event.jpg", alt: "Attendees at SS&C Blue Prism Live Singapore", cap: "Event floor · 258 executives" },
+          { src: "mowin-event-stage.jpg", alt: "Main stage at SS&C Blue Prism Live Singapore", cap: "Main stage" }
         ]
       },
       {
@@ -269,10 +261,10 @@ const CONTENT = {
         tag: "Deputy of Marketing",
         blurb: "Led a team of marketing executives behind “Kaiho” — identity rollout, an Instagram grid, TikTok highlights, EDMs, merchandise and an on-campus floor installation.",
         imgs: [
-          { src: "assets/kaiho-instagram.jpg", alt: "Kaiho 2023 Instagram feed designs", cap: "Instagram grid" },
-          { src: "assets/kaiho-merch.jpg", alt: "Kaiho lanyard, towel, bottle and floor installation", cap: "Merch & installation" },
-          { src: "assets/kaiho-tiktok.jpg", alt: "Sports Fiesta TikTok highlights", cap: "TikTok highlights" },
-          { src: "assets/kaiho-team.jpg", alt: "The SMU Sports Fiesta marketing team", cap: "The marketing team" }
+          { src: "kaiho-instagram.jpg", alt: "Kaiho 2023 Instagram feed designs", cap: "Instagram grid" },
+          { src: "kaiho-merch.jpg", alt: "Kaiho lanyard, towel, bottle and floor installation", cap: "Merch & installation" },
+          { src: "kaiho-tiktok.jpg", alt: "Sports Fiesta TikTok highlights", cap: "TikTok highlights" },
+          { src: "kaiho-team.jpg", alt: "The SMU Sports Fiesta marketing team", cap: "The marketing team" }
         ]
       },
       {
@@ -280,9 +272,9 @@ const CONTENT = {
         tag: "Onsite & campaign marketing",
         blurb: "Daily onsite banner updates, third-party listing support, market research and creator-led content for Thailand's beauty and wellness booking platform.",
         imgs: [
-          { src: "assets/gowabi-onsite.jpg", alt: "GoWabi homepage 11.11 campaign banner", cap: "Onsite banners" },
-          { src: "assets/gowabi-instagram.jpg", alt: "GoWabi Instagram feed featuring creator content", cap: "Creator content" },
-          { src: "assets/gowabi-tiktok.jpg", alt: "GoWabi TikTok creator video", cap: "TikTok KOL video" }
+          { src: "gowabi-onsite.jpg", alt: "GoWabi homepage 11.11 campaign banner", cap: "Onsite banners" },
+          { src: "gowabi-instagram.jpg", alt: "GoWabi Instagram feed featuring creator content", cap: "Creator content" },
+          { src: "gowabi-tiktok.jpg", alt: "GoWabi TikTok creator video", cap: "TikTok KOL video" }
         ]
       }
     ]
@@ -304,6 +296,6 @@ const CONTENT = {
   contact: {
     label: "07 — CONTACT",
     title: "Let's build<br>something <span>smart.</span>",
-    note: "Open to growth, CRM, lifecycle and marketing-technology roles from March 2027."
+    note: "Open to growth, CRM, lifecycle and AI and technology roles from March 2027."
   }
 };
